@@ -1,0 +1,6 @@
+Delta drives the first signal.
+SIGMA appears once here, while omega appears twice: omega!
+Random words are included to test percentages and total-word counting.
+Is delta counted with punctuation? Yes, delta.
+Noisy tokens like delta123 or _sigma_ should not match exact keywords.
+Final line: sigma, DELTA, and OMEGA.
